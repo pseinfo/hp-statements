@@ -13,6 +13,7 @@ export default ( {
     et: 'Võib kahjustada viljakust.',
     fi: 'Saattaa heikentää hedelmällisyyttä.',
     fr: 'Peut nuire à la fertilité.',
+    ga: 'D\'fhéadfadh sé damáiste a dhéanamh do thorthúlacht.',
     hr: 'Može štetno djelovati na plodnost.',
     hu: 'Károsíthatja a termékenységet.',
     it: 'Può nuocere alla fertilità.',

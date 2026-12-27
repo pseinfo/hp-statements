@@ -13,6 +13,7 @@ export default ( {
     et: 'Võib kahjustada viljakust. Võib kahjustada loodet.',
     fi: 'Saattaa heikentää hedelmällisyyttä. Saattaa vaurioittaa sikiötä.',
     fr: 'Peut nuire à la fertilité. Peut nuire au fœtus.',
+    ga: 'D\'fhéadfadh sé damáiste a dhéanamh do thorthúlacht. D\'fhéadfadh sé damáiste a dhéanamh don leanbh sa bhroinn.',
     hr: 'Može štetno djelovati na plodnost. Može naškoditi nerođenom djetetu.',
     hu: 'Károsíthatja a termékenységet. Károsíthatja a születendő gyermeket.',
     it: 'Può nuocere alla fertilità. Può nuocere al feto.',
