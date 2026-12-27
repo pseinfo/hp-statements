@@ -13,6 +13,7 @@ export default ( {
     et: 'Võib kahjustada loodet.',
     fi: 'Saattaa vaurioittaa sikiötä.',
     fr: 'Peut nuire au fœtus.',
+    ga: 'D\'fhéadfadh sé damáiste a dhéanamh don leanbh sa bhroinn.',
     hr: 'Može naškoditi nerođenom djetetu.',
     hu: 'Károsíthatja a születendő gyermeket.',
     it: 'Può nuocere al feto.',

@@ -13,6 +13,7 @@ export default ( {
     et: 'Sissehingamisel võib põhjustada vähktõbe.',
     fi: 'Saattaa aiheuttaa syöpää hengitettynä.',
     fr: 'Peut provoquer le cancer par inhalation.',
+    ga: 'D\'fhéadfadh sé a bheith ina chúis le hailse trí ionanálú.',
     hr: 'Može uzrokovati rak ako se udiše.',
     hu: 'Belélegzéssel rákot okozhat.',
     it: 'Può provocare il cancro se inalato.',

@@ -13,6 +13,7 @@ export default ( {
     et: 'Arvatavasti kahjustab viljakust.',
     fi: 'Epäillään heikentävän hedelmällisyyttä.',
     fr: 'Susceptible de nuire à la fertilité.',
+    ga: 'Meastar go bhféadfadh sé damáiste a dhéanamh do thorthúlacht.',
     hr: 'Sumnja na moguće štetno djelovanje na plodnost.',
     hu: 'Feltehetően károsítja a termékenységet.',
     it: 'Sospettato di nuocere alla fertilità',

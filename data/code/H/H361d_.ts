@@ -13,6 +13,7 @@ export default ( {
     et: 'Arvatavasti kahjustab loodet.',
     fi: 'Epäillään vaurioittavan sikiötä.',
     fr: 'Susceptible de nuire au fœtus.',
+    ga: 'Meastar go bhféadfadh sé damáiste a dhéanamh don leanbh sa bhroinn.',
     hr: 'Sumnja na mogućnost štetnog djelovanja na nerođeno dijete.',
     hu: 'Feltehetően károsítja a születendő gyermeket.',
     it: 'Sospettato di nuocere al feto.',
